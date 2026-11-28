@@ -1345,45 +1345,38 @@ export function NodeGrid() {
         aria-label="服务器集群与监控列表"
         data-palette={themeSettings.matrixColorTheme || "default"}
       >
-        {showHomeOverview && (
-          <div className="mao-section-header">
-            <div className="mao-section-top-row">
-              <div className="mao-badge">
-                <Server size={12} className="text-(--text-primary)" />
-                <span>服务器集群</span>
-              </div>
-              {showHomeSort && (
-                <div className="mao-section-header-actions">
-                  <HomeSortControl state={sort} />
+        {(showHomeOverview || showGroupTabs || showRegionBar || showHomeSort) && (
+          <div className="bcg-cluster-toolbar">
+            <div className="bcg-cluster-toolbar-left">
+              {showHomeOverview && (
+                <div className="bcg-cluster-heading">
+                  <Server size={14} className="bcg-cluster-heading-icon" aria-hidden="true" />
+                  <h2 className="mao-section-title">服务器集群</h2>
                 </div>
               )}
+              {showGroupTabs && (
+                <div className={controlsWrapClassName} style={controlsStyle}>
+                  <GroupTabs
+                    groups={groupOptions}
+                    selectedGroup={selectedGroup}
+                    onSelectGroup={setSelectedGroup}
+                  />
+                </div>
+              )}
+              {showRegionBar && (
+                <RegionTabs
+                  regions={regionOptions}
+                  selectedRegion={selectedRegion}
+                  onSelectRegion={setSelectedRegion}
+                />
+              )}
             </div>
-            <div className="mao-section-title-wrap">
-              <h2 className="mao-section-title">服务器矩阵与实时监控</h2>
-              <p className="mao-section-sub">
-                实时监控服务器负载、资源占用、网络吞吐与在线状态。
-              </p>
-            </div>
-          </div>
-        )}
-        {((!showHomeOverview && showHomeSort) || showGroupTabs) && (
-          <div className={controlsWrapClassName} style={controlsStyle}>
-            {showGroupTabs && (
-              <GroupTabs
-                groups={groupOptions}
-                selectedGroup={selectedGroup}
-                onSelectGroup={setSelectedGroup}
-              />
+            {showHomeSort && (
+              <div className="mao-section-header-actions">
+                <HomeSortControl state={sort} />
+              </div>
             )}
-            {!showHomeOverview && showHomeSort && <HomeSortControl state={sort} />}
           </div>
-        )}
-        {showRegionBar && (
-          <RegionTabs
-            regions={regionOptions}
-            selectedRegion={selectedRegion}
-            onSelectRegion={setSelectedRegion}
-          />
         )}
         {isList ? (
           cardsReady ? <NodeListView uuids={orderedUuids} /> : null

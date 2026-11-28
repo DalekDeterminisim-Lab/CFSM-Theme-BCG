@@ -79,11 +79,11 @@ export const DEFAULT_PING_LATENCY_THRESHOLDS: PingLatencyThresholds = {
 };
 
 export const DEFAULT_PING_LATENCY_COLORS: PingLatencyColors = {
-  excellent: "#10b981",
-  good: "#84cc16",
-  moderate: "#eab308",
-  elevated: "#f59e0b",
-  critical: "#ef4444",
+  excellent: "#3d8c70",
+  good: "#6e9e79",
+  moderate: "#b59b58",
+  elevated: "#c28654",
+  critical: "#b56962",
 };
 
 export const DEFAULT_PING_LOSS_THRESHOLDS: PingLossThresholds = {
@@ -92,10 +92,10 @@ export const DEFAULT_PING_LOSS_THRESHOLDS: PingLossThresholds = {
 };
 
 export const DEFAULT_PING_LOSS_COLORS: PingLossColors = {
-  zero: "#10b981",
-  low: "#eab308",
-  medium: "#f97316",
-  high: "#ef4444",
+  zero: "#52947b",
+  low: "#baa05a",
+  medium: "#c18458",
+  high: "#b4655f",
 };
 
 export interface StatusBarPreset {
@@ -353,7 +353,7 @@ export const DEFAULT_THEME_SETTINGS: ResolvedThemeSettings = {
   mobileNodeViewMode: "compact",
   serverCardTemplate: "layered",
   clusterOverviewMode: "classic",
-  matrixColorTheme: "eva",
+  matrixColorTheme: "default",
   matrixMockFill: false,
   matrixBootAnimation: true,
   matrixBootEffect: "laser-scan",

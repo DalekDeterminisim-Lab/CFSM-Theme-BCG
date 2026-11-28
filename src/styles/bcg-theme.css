@@ -1,8 +1,7 @@
 /* ==========================================================================
    BCG (Boston Consulting Group) Executive Editorial Theme for CF-Server-Monitor
-   Built on top of CFSM-SAO (MIT) — crisp editorial typography, signature
-   BCG Emerald (#177B57), architectural hairline borders, restrained consulting
-   data palettes, and zero neon / heavy glassmorphism.
+   v1.0.1 — High-density executive layout (zero wasted whitespace),
+   low-saturation eye-friendly consulting data palette, and signature BCG Emerald.
    ========================================================================== */
 
 :root,
@@ -16,7 +15,7 @@
   --surface-bg: #f4f5f3;
   --surface: #ffffff;
   --surface-elev: #ebefec;
-  --surface-sunken: #f2f5f3;
+  --surface-sunken: #f3f6f4;
   --hover-bg: #eef3f0;
 
   /* Architectural hairlines */
@@ -26,9 +25,9 @@
   --hairline: rgba(11, 59, 42, 0.09);
 
   /* High-contrast editorial ink */
-  --text-primary: #111c18;
-  --text-secondary: #3f524a;
-  --text-tertiary: #667a71;
+  --text-primary: #131e1a;
+  --text-secondary: #42544d;
+  --text-tertiary: #6a7c74;
   --text-on-strong: #ffffff;
 
   --fill-secondary: rgba(11, 59, 42, 0.08);
@@ -37,68 +36,68 @@
   /* BCG brand emerald */
   --bcg-emerald: #177b57;
   --bcg-forest: #0b4f37;
+  --bcg-sage: #3d8c70;
   --bcg-mint-tint: rgba(23, 123, 87, 0.09);
   --accent-500: #177b57;
   --accent-strong: #0b4f37;
   --theme-accent: #177b57;
   --ring: rgba(23, 123, 87, 0.35);
 
-  /* Consulting chart metric palette (restrained, print-safe) */
+  /* Low-saturation, print-grade consulting metric palette */
   --progress-bg: #dfe6e2;
-  --progress-cpu: #177b57;
-  --progress-memory: #0f5f66;
-  --progress-swap: #4a6b60;
-  --progress-disk: #b87c24;
-  --progress-network: #1f8f66;
-  --progress-load: #7d5c3b;
+  --progress-cpu: #3d8c70;
+  --progress-memory: #2f7378;
+  --progress-swap: #5a786d;
+  --progress-disk: #b5924d;
+  --progress-network: #3f9376;
+  --progress-load: #8c6d51;
 
-  --status-success: #177b57;
-  --status-warning: #b87c24;
-  --status-error: #b8332a;
-  --status-info: #0f5f66;
-  --status-online: #177b57;
-  --status-offline: #73827b;
+  --status-success: #3d8c70;
+  --status-warning: #b5924d;
+  --status-error: #b56962;
+  --status-info: #2f7378;
+  --status-online: #3d8c70;
+  --status-offline: #788680;
 
-  /* Latency tiers: BCG emerald → sage green → warm ochre → amber → brick red */
-  --latency-excellent: #177b57;
-  --latency-good: #4f9a6e;
-  --latency-moderate: #b2932a;
-  --latency-elevated: #c47624;
-  --latency-critical: #b8332a;
+  /* Eye-friendly low-saturation latency tiers (Morandi / FT / BCG print scale) */
+  --latency-excellent: #3d8c70;
+  --latency-good: #6e9e79;
+  --latency-moderate: #b59b58;
+  --latency-elevated: #c28654;
+  --latency-critical: #b56962;
 
   /* Bandwidth heat */
-  --speed-idle: #177b57;
-  --speed-low: #b28726;
-  --speed-high: #c46d24;
-  --speed-max: #b8332a;
+  --speed-idle: #3d8c70;
+  --speed-low: #b3924e;
+  --speed-high: #bf7f52;
+  --speed-max: #b56962;
 
   /* Traffic direction */
-  --traffic-up: #0b4f37;
-  --traffic-down: #1f8f66;
+  --traffic-up: #2f7378;
+  --traffic-down: #3d8c70;
 
   /* Overview stat card metric color variables */
-  --metric-connections-color: #0f5f66;
-  --metric-cpu-color: #177b57;
-  --metric-ram-color: #216e75;
-  --metric-disk-color: #b87c24;
-  --metric-traffic-color: #0b4f37;
-  --metric-uptime-color: #1f8f66;
-  --metric-asset-color: #7d5c3b;
-  --metric-nodes-color: #177b57;
-  --metric-bandwidth-color: #0f5f66;
-  --metric-swap-color: #4a6b60;
-  --metric-load-color: #9e6b29;
-  --metric-process-color: #2e6b5e;
-  --metric-cores-color: #0b4f37;
-  --metric-ping-color: #177b57;
-  --metric-loss-color: #177b57;
-  --loss-color-good: #177b57;
-  --loss-color-warning: #b87c24;
-  --loss-color-error: #b8332a;
+  --metric-connections-color: #2f7378;
+  --metric-cpu-color: #3d8c70;
+  --metric-ram-color: #3b7d82;
+  --metric-disk-color: #b5924d;
+  --metric-traffic-color: #2f7378;
+  --metric-uptime-color: #3d8c70;
+  --metric-asset-color: #8c6d51;
+  --metric-nodes-color: #3d8c70;
+  --metric-bandwidth-color: #2f7378;
+  --metric-swap-color: #5a786d;
+  --metric-load-color: #a87f4b;
+  --metric-process-color: #467d6f;
+  --metric-cores-color: #177b57;
+  --metric-ping-color: #3d8c70;
+  --metric-loss-color: #52947b;
+  --loss-color-good: #52947b;
+  --loss-color-warning: #baa05a;
+  --loss-color-error: #b4655f;
 
-  /* Override green tag badges for V4/V6 pills to BCG emerald */
   --tag-green-bg: rgba(23, 123, 87, 0.1);
-  --tag-green-fg: #0b4f37;
+  --tag-green-fg: #145e43;
   --tag-gray-bg: rgba(11, 59, 42, 0.06);
   --tag-gray-fg: #3b4d45;
 
@@ -110,15 +109,15 @@
   --surface-bg: #08100d;
   --surface: #12201a;
   --surface-elev: #0d1814;
-  --surface-sunken: #09120e;
+  --surface-sunken: #0a1410;
   --hover-bg: #182a23;
 
   --border: rgba(145, 208, 179, 0.13);
   --border-subtle: rgba(145, 208, 179, 0.07);
-  --border-strong: rgba(145, 208, 179, 0.26);
+  --border-strong: rgba(145, 208, 179, 0.25);
   --hairline: rgba(145, 208, 179, 0.1);
 
-  --text-primary: #eef4f1;
+  --text-primary: #edf3f0;
   --text-secondary: #9bb1a7;
   --text-tertiary: #6d847a;
   --text-on-strong: #06100c;
@@ -126,70 +125,71 @@
   --fill-secondary: rgba(145, 208, 179, 0.1);
   --fill-tertiary: rgba(145, 208, 179, 0.05);
 
-  --bcg-emerald: #2cc58b;
+  --bcg-emerald: #38ad80;
   --bcg-forest: #177b57;
-  --bcg-mint-tint: rgba(44, 197, 139, 0.13);
-  --accent-500: #2cc58b;
+  --bcg-sage: #4ea584;
+  --bcg-mint-tint: rgba(56, 173, 128, 0.13);
+  --accent-500: #38ad80;
   --accent-strong: #177b57;
-  --theme-accent: #2cc58b;
-  --ring: rgba(44, 197, 139, 0.45);
+  --theme-accent: #38ad80;
+  --ring: rgba(56, 173, 128, 0.45);
 
   --progress-bg: #1d3129;
-  --progress-cpu: #2cc58b;
-  --progress-memory: #39a5ab;
-  --progress-swap: #6da18e;
-  --progress-disk: #d99b38;
-  --progress-network: #38d399;
-  --progress-load: #b68a5d;
+  --progress-cpu: #4ea584;
+  --progress-memory: #4b9ca1;
+  --progress-swap: #6e9989;
+  --progress-disk: #c9a35d;
+  --progress-network: #53b38f;
+  --progress-load: #b38e6a;
 
-  --status-success: #2cc58b;
-  --status-warning: #d99b38;
-  --status-error: #e0554b;
-  --status-info: #39a5ab;
-  --status-online: #2cc58b;
+  --status-success: #4ea584;
+  --status-warning: #c9a35d;
+  --status-error: #c97870;
+  --status-info: #4b9ca1;
+  --status-online: #4ea584;
   --status-offline: #687c73;
 
-  --latency-excellent: #2cc58b;
-  --latency-good: #6ec489;
-  --latency-moderate: #cfb347;
-  --latency-elevated: #d98e36;
-  --latency-critical: #e0554b;
+  --latency-excellent: #4ea584;
+  --latency-good: #7bb287;
+  --latency-moderate: #c7ae68;
+  --latency-elevated: #d19664;
+  --latency-critical: #c97870;
 
-  --speed-idle: #2cc58b;
-  --speed-low: #d9a438;
-  --speed-high: #de823c;
-  --speed-max: #e0554b;
+  --speed-idle: #4ea584;
+  --speed-low: #c9a35d;
+  --speed-high: #cf8f60;
+  --speed-max: #c97870;
 
-  --traffic-up: #39a5ab;
-  --traffic-down: #2cc58b;
+  --traffic-up: #4b9ca1;
+  --traffic-down: #4ea584;
 
-  --metric-connections-color: #39a5ab;
-  --metric-cpu-color: #2cc58b;
-  --metric-ram-color: #4eb7bc;
-  --metric-disk-color: #d99b38;
-  --metric-traffic-color: #2cc58b;
-  --metric-uptime-color: #38d399;
-  --metric-asset-color: #c79c6d;
-  --metric-nodes-color: #2cc58b;
-  --metric-bandwidth-color: #39a5ab;
-  --metric-swap-color: #6da18e;
-  --metric-load-color: #d99b38;
-  --metric-process-color: #5cb898;
-  --metric-cores-color: #2cc58b;
-  --metric-ping-color: #2cc58b;
-  --metric-loss-color: #2cc58b;
-  --loss-color-good: #2cc58b;
-  --loss-color-warning: #d99b38;
-  --loss-color-error: #e0554b;
+  --metric-connections-color: #4b9ca1;
+  --metric-cpu-color: #4ea584;
+  --metric-ram-color: #5caab0;
+  --metric-disk-color: #c9a35d;
+  --metric-traffic-color: #4b9ca1;
+  --metric-uptime-color: #53b38f;
+  --metric-asset-color: #bfa07a;
+  --metric-nodes-color: #4ea584;
+  --metric-bandwidth-color: #4b9ca1;
+  --metric-swap-color: #6e9989;
+  --metric-load-color: #c9a35d;
+  --metric-process-color: #62ab92;
+  --metric-cores-color: #4ea584;
+  --metric-ping-color: #4ea584;
+  --metric-loss-color: #5ba68b;
+  --loss-color-good: #5ba68b;
+  --loss-color-warning: #c9ae66;
+  --loss-color-error: #c97870;
 
-  --tag-green-bg: rgba(44, 197, 139, 0.14);
-  --tag-green-fg: #5de0ad;
+  --tag-green-bg: rgba(56, 173, 128, 0.14);
+  --tag-green-fg: #6cd4ab;
   --tag-gray-bg: rgba(145, 208, 179, 0.1);
   --tag-gray-fg: #b4c8be;
 }
 
 /* ==========================================================================
-   1. Top Navigation Bar — BCG Signature Emerald Accent Rule
+   1. Top Navigation Bar — Compact BCG Emerald Rule
    ========================================================================== */
 .mao-top-nav-bar {
   background: var(--surface) !important;
@@ -204,6 +204,10 @@
   border-bottom: 1px solid var(--border) !important;
 }
 
+.app-main {
+  padding-top: 0.85rem !important;
+}
+
 .mao-nav-title,
 .home-brand-title {
   font-family: var(--font-serif-bcg);
@@ -212,15 +216,49 @@
 }
 
 /* ==========================================================================
-   2. Editorial Typography & Removal of Rainbow / Aurora Sweep Effects
+   2. High-Density Hero Header — Zero Dead Whitespace
    ========================================================================== */
-.mao-hero-greeting,
-.mao-section-title,
-.instance-panel-title,
-.theme-error-title {
+.mao-dashboard-hero {
+  border-radius: 8px !important;
+  border: 1px solid var(--border) !important;
+  border-top: 2px solid var(--bcg-emerald) !important;
+  background: var(--surface-elev) !important;
+  box-shadow: 0 2px 8px -4px rgba(11, 59, 42, 0.06) !important;
+  padding: 14px 16px !important;
+  margin-bottom: 14px !important;
+  gap: 14px !important;
+}
+
+:root[data-appearance="dark"] .mao-dashboard-hero {
+  background: var(--surface-elev) !important;
+  box-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.55) !important;
+}
+
+.mao-hero-main {
+  justify-content: flex-start !important;
+  gap: 10px !important;
+}
+
+/* Collapse 3 stacked lines into one tight executive header row */
+.mao-hero-header {
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px 10px !important;
+  margin-bottom: 2px !important;
+}
+
+.mao-hero-greeting {
   font-family: var(--font-serif-bcg);
-  font-weight: 700;
+  font-size: clamp(16px, 1.35vw, 19px) !important;
+  font-weight: 700 !important;
   letter-spacing: -0.015em;
+  line-height: 1.2 !important;
+}
+
+/* Remove redundant status subtitle (status & node count already live on the right card) */
+.mao-hero-subtitle {
+  display: none !important;
 }
 
 .aurora-text-layer-animated,
@@ -235,43 +273,29 @@
 :root[data-appearance="dark"] .aurora-text-layer-animated,
 :root[data-appearance="dark"] .aurora-text-layer-only,
 :root[data-appearance="dark"] .dia-sweep-layer {
-  background-image: linear-gradient(120deg, #eef4f1 0%, #6ee7b7 60%, #2cc58b 100%) !important;
+  background-image: linear-gradient(120deg, #edf3f0 0%, #7ad8b2 60%, #38ad80 100%) !important;
 }
 
 .mao-badge {
   border-radius: 3px !important;
   background: var(--bcg-mint-tint) !important;
-  border: 1px solid color-mix(in srgb, var(--bcg-emerald) 28%, transparent) !important;
+  border: 1px solid color-mix(in srgb, var(--bcg-emerald) 26%, transparent) !important;
   color: var(--bcg-forest) !important;
   letter-spacing: 0.03em;
-  text-transform: uppercase;
   font-size: 11px !important;
   font-weight: 700 !important;
+  padding: 3px 8px !important;
 }
 
 :root[data-appearance="dark"] .mao-badge {
-  color: #7ee8bd !important;
+  color: #7ad8b2 !important;
 }
 
-/* ==========================================================================
-   3. Architectural Containers — Sharp Geometry, Paper Cards, Zero Blur
-   ========================================================================== */
-.mao-dashboard-hero,
-.mao-cluster-card {
-  border-radius: 8px !important;
-  border: 1px solid var(--border) !important;
-  border-top: 2px solid var(--bcg-emerald) !important;
-  background: var(--surface-elev) !important;
-  box-shadow: 0 2px 10px -4px rgba(11, 59, 42, 0.06) !important;
+/* Overview Metric Cards — tighter padding & uniform height */
+.mao-stat-grid {
+  gap: 10px !important;
 }
 
-:root[data-appearance="dark"] .mao-dashboard-hero,
-:root[data-appearance="dark"] .mao-cluster-card {
-  background: var(--surface-elev) !important;
-  box-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.55) !important;
-}
-
-/* Overview Metric Cards */
 .mao-stat-card {
   border-radius: 5px !important;
   border: 1px solid var(--border) !important;
@@ -279,6 +303,8 @@
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
   box-shadow: 0 1px 2px rgba(11, 59, 42, 0.04) !important;
+  padding: 11px 13px !important;
+  min-height: 86px !important;
 }
 
 .mao-stat-card:hover {
@@ -298,7 +324,7 @@
   border-color: color-mix(in srgb, var(--bcg-emerald) 55%, var(--border)) !important;
 }
 
-/* Neutralize non-BCG EVA / Divergence palette overrides on overview cards */
+/* Neutralize EVA / Divergence palette overrides on overview cards */
 [data-palette="eva"] .mao-stat-card,
 [data-palette="divergence"] .mao-stat-card,
 [data-palette="default"] .mao-stat-card {
@@ -309,21 +335,179 @@
   --metric-traffic-color: var(--traffic-up);
   --metric-uptime-color: var(--status-success);
   --metric-asset-color: var(--progress-load);
-  --metric-nodes-color: var(--bcg-emerald);
+  --metric-nodes-color: var(--bcg-sage);
   --metric-bandwidth-color: var(--status-info);
   --metric-swap-color: var(--progress-swap);
   --metric-load-color: var(--progress-disk);
   --metric-process-color: var(--progress-network);
   --metric-cores-color: var(--bcg-emerald);
-  --metric-ping-color: var(--bcg-emerald);
-  --metric-loss-color: var(--bcg-emerald);
+  --metric-ping-color: var(--bcg-sage);
+  --metric-loss-color: var(--loss-color-good);
   --loss-color-good: var(--status-success);
   --loss-color-warning: var(--status-warning);
   --loss-color-error: var(--status-error);
 }
 
 /* ==========================================================================
-   4. Server Cards (Classic & Layered) — Executive Report Exhibit Style
+   3. Right-side Cluster Status Panel — Eliminate All Residual EVA Purple
+   ========================================================================== */
+.mao-progress-container {
+  border-radius: 6px !important;
+  border: 1px solid var(--border) !important;
+  background: var(--surface) !important;
+  padding: 13px 15px !important;
+  gap: 10px !important;
+}
+
+.mao-progress-section {
+  border-radius: 5px !important;
+  background: var(--surface-sunken) !important;
+  border: 1px solid var(--border-subtle) !important;
+  padding: 9px 11px !important;
+}
+
+.mao-progress-container .mao-node-block.is-online,
+.mao-progress-container .mao-seamless-segment.is-online,
+.mao-progress-container[data-palette="eva"] .mao-node-block.is-online,
+.mao-progress-container[data-palette="eva"] .mao-seamless-segment.is-online,
+.mao-progress-container[data-palette="divergence"] .mao-node-block.is-online,
+.mao-progress-container[data-palette="divergence"] .mao-seamless-segment.is-online {
+  background: var(--bcg-sage) !important;
+  box-shadow: none !important;
+}
+
+.mao-status-pill {
+  border-radius: 3px !important;
+}
+
+.mao-progress-container[data-palette="eva"] .mao-status-pill.is-healthy,
+.mao-status-pill.is-healthy {
+  background: var(--bcg-mint-tint) !important;
+  color: var(--bcg-forest) !important;
+  border-color: color-mix(in srgb, var(--bcg-emerald) 26%, transparent) !important;
+}
+
+:root[data-appearance="dark"] .mao-progress-container[data-palette="eva"] .mao-status-pill.is-healthy,
+:root[data-appearance="dark"] .mao-status-pill.is-healthy {
+  color: #6cd4ab !important;
+}
+
+/* Neutralize purple IDLE/rating pill on the right status header */
+.mao-progress-container [class*="badge"],
+.mao-progress-container [class*="pill"]:not(.is-healthy):not(.is-warning) {
+  border-radius: 3px !important;
+  background: var(--tag-gray-bg) !important;
+  color: var(--text-secondary) !important;
+  border-color: var(--border) !important;
+}
+
+/* ==========================================================================
+   4. Single-Row Executive Cluster Toolbar — Zero Wasted Whitespace
+   ========================================================================== */
+.mao-cluster-card {
+  border-radius: 8px !important;
+  border: 1px solid var(--border) !important;
+  border-top: 2px solid var(--bcg-emerald) !important;
+  background: var(--surface-elev) !important;
+  box-shadow: 0 2px 8px -4px rgba(11, 59, 42, 0.06) !important;
+  padding: 14px 16px !important;
+  gap: 12px !important;
+}
+
+:root[data-appearance="dark"] .mao-cluster-card {
+  background: var(--surface-elev) !important;
+  box-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.55) !important;
+}
+
+.bcg-cluster-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  width: 100%;
+}
+
+.bcg-cluster-toolbar-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.bcg-cluster-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-right: 10px;
+  border-right: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.bcg-cluster-heading-icon {
+  color: var(--bcg-emerald);
+  flex-shrink: 0;
+}
+
+.bcg-cluster-heading .mao-section-title {
+  font-family: var(--font-serif-bcg);
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  margin: 0 !important;
+  white-space: nowrap;
+}
+
+.bcg-cluster-toolbar .home-controls-bar,
+.bcg-cluster-toolbar .home-region-bar {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.bcg-cluster-toolbar .home-region-bar {
+  gap: 6px !important;
+}
+
+.bcg-cluster-toolbar .home-region-chip,
+.bcg-cluster-toolbar .home-region-bar button {
+  border-radius: 3px !important;
+  min-height: 28px !important;
+  padding: 2px 8px !important;
+  font-size: 12px !important;
+}
+
+.home-group-tabs {
+  border-radius: 4px !important;
+  border: 1px solid var(--border) !important;
+  background: var(--surface) !important;
+  padding: 2px !important;
+}
+
+.home-group-tabs button {
+  border-radius: 3px !important;
+  font-weight: 600;
+  min-height: 26px !important;
+  padding: 2px 10px !important;
+  font-size: 12px !important;
+}
+
+.home-group-tabs button[data-active="true"] {
+  background: var(--bcg-emerald) !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+:root[data-appearance="dark"] .home-group-tabs button[data-active="true"] {
+  background: var(--bcg-emerald) !important;
+  color: #06120d !important;
+}
+
+/* ==========================================================================
+   5. Server Cards & Eye-Friendly Latency / Loss Rows
    ========================================================================== */
 .server-card,
 .compact-node-card,
@@ -337,12 +521,11 @@
 .server-card:hover,
 .compact-node-card:hover,
 .mini-node-card:hover {
-  border-color: color-mix(in srgb, var(--bcg-emerald) 48%, var(--border)) !important;
-  box-shadow: 0 8px 20px -8px rgba(11, 59, 42, 0.14) !important;
+  border-color: color-mix(in srgb, var(--bcg-emerald) 45%, var(--border)) !important;
+  box-shadow: 0 8px 18px -8px rgba(11, 59, 42, 0.13) !important;
   transform: translateY(-1px);
 }
 
-/* Layered dual-tier card → Crisp exhibit body + tinted footnote latency deck */
 .server-card.is-layered,
 .compact-node-card.is-layered,
 .mini-node-card.is-layered {
@@ -371,7 +554,7 @@
   border-color: color-mix(in srgb, var(--bcg-emerald) 45%, var(--border)) !important;
   border-top-color: var(--bcg-forest) !important;
   background: var(--surface-sunken) !important;
-  box-shadow: 0 10px 24px -8px rgba(11, 59, 42, 0.14) !important;
+  box-shadow: 0 10px 22px -8px rgba(11, 59, 42, 0.14) !important;
   transform: translateY(-1px);
 }
 
@@ -407,11 +590,6 @@
   border-top-color: var(--status-offline) !important;
 }
 
-.server-card-title-link {
-  font-weight: 700;
-  letter-spacing: -0.015em;
-}
-
 .server-card-title-link:hover {
   color: var(--bcg-emerald) !important;
 }
@@ -422,32 +600,78 @@
   letter-spacing: 0.03em;
 }
 
+/* Soften latency & loss bar saturation so 6-line multi-ping stays comfortable to scan */
+.health-bar-row {
+  opacity: 0.84;
+  transition: opacity 150ms ease;
+}
+
+.multi-ping-metric-row:hover .health-bar-row,
+.server-health-block:hover .health-bar-row {
+  opacity: 1;
+}
+
+.multi-ping-name-text {
+  color: var(--text-secondary) !important;
+  font-weight: 600 !important;
+}
+
 /* ==========================================================================
-   5. Group Tabs, Controls & Floating Bar — Sharp Executive Controls
+   6. Cluster Heatmap Matrix — BCG Emerald Gradient
    ========================================================================== */
-.home-group-tabs {
-  border-radius: 5px !important;
-  border: 1px solid var(--border) !important;
-  background: var(--surface) !important;
-  padding: 3px !important;
+.mao-matrix-section .mao-heatmap-cell {
+  border-radius: 2px !important;
 }
 
-.home-group-tabs button {
-  border-radius: 3px !important;
-  font-weight: 600;
-}
-
-.home-group-tabs button[data-active="true"] {
-  background: var(--bcg-emerald) !important;
-  color: #ffffff !important;
+.mao-matrix-section .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section .mao-legend-box.is-low-load,
+.mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section[data-palette="eva"] .mao-legend-box.is-low-load {
+  background: rgba(61, 140, 112, 0.24) !important;
   box-shadow: none !important;
 }
 
-:root[data-appearance="dark"] .home-group-tabs button[data-active="true"] {
-  background: var(--bcg-emerald) !important;
-  color: #06120d !important;
+:root[data-appearance="dark"] .mao-matrix-section .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+:root[data-appearance="dark"] .mao-matrix-section .mao-legend-box.is-low-load,
+:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-legend-box.is-low-load {
+  background: #144433 !important;
+  box-shadow: none !important;
 }
 
+.mao-matrix-section .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section .mao-legend-box.is-medium-load,
+.mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section[data-palette="eva"] .mao-legend-box.is-medium-load {
+  background: #3d8c70 !important;
+  box-shadow: none !important;
+}
+
+:root[data-appearance="dark"] .mao-matrix-section .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+:root[data-appearance="dark"] .mao-matrix-section .mao-legend-box.is-medium-load,
+:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-legend-box.is-medium-load {
+  background: #4ea584 !important;
+  box-shadow: none !important;
+}
+
+.mao-matrix-section .mao-heatmap-cell.is-high-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section .mao-legend-box.is-high-load,
+.mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-high-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section[data-palette="eva"] .mao-legend-box.is-high-load {
+  background: #b5924d !important;
+  box-shadow: none !important;
+}
+
+.mao-matrix-section .mao-heatmap-cell.is-offline:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section .mao-legend-box.is-offline {
+  background: #b56962 !important;
+  box-shadow: none !important;
+}
+
+/* ==========================================================================
+   7. Controls, Detail Panels & Site Footer
+   ========================================================================== */
 .control-button {
   border-radius: 5px !important;
   background: var(--surface) !important;
@@ -461,67 +685,17 @@
   color: var(--bcg-emerald) !important;
 }
 
-/* ==========================================================================
-   6. Cluster Heatmap Matrix — BCG Emerald Gradient (Overrides EVA Neon)
-   ========================================================================== */
-.mao-matrix-section .mao-heatmap-cell {
-  border-radius: 2px !important;
-}
-
-.mao-matrix-section .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-.mao-matrix-section .mao-legend-box.is-low-load,
-.mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-.mao-matrix-section[data-palette="eva"] .mao-legend-box.is-low-load {
-  background: rgba(23, 123, 87, 0.24) !important;
-  box-shadow: none !important;
-}
-
-:root[data-appearance="dark"] .mao-matrix-section .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-:root[data-appearance="dark"] .mao-matrix-section .mao-legend-box.is-low-load,
-:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-legend-box.is-low-load {
-  background: #124533 !important;
-  box-shadow: none !important;
-}
-
-.mao-matrix-section .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-.mao-matrix-section .mao-legend-box.is-medium-load,
-.mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-.mao-matrix-section[data-palette="eva"] .mao-legend-box.is-medium-load {
-  background: #177b57 !important;
-  box-shadow: none !important;
-}
-
-:root[data-appearance="dark"] .mao-matrix-section .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-:root[data-appearance="dark"] .mao-matrix-section .mao-legend-box.is-medium-load,
-:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-legend-box.is-medium-load {
-  background: #2cc58b !important;
-  box-shadow: none !important;
-}
-
-.mao-matrix-section .mao-heatmap-cell.is-high-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-.mao-matrix-section .mao-legend-box.is-high-load,
-.mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-high-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-.mao-matrix-section[data-palette="eva"] .mao-legend-box.is-high-load {
-  background: #b87c24 !important;
-  box-shadow: none !important;
-}
-
-.mao-matrix-section .mao-heatmap-cell.is-offline:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
-.mao-matrix-section .mao-legend-box.is-offline {
-  background: #b8332a !important;
-  box-shadow: none !important;
-}
-
-/* ==========================================================================
-   7. Instance Detail Panels, Modals, and Site Footer
-   ========================================================================== */
 .instance-panel {
   border-radius: 6px !important;
   border: 1px solid var(--border) !important;
   background: var(--surface) !important;
   box-shadow: 0 1px 3px rgba(11, 59, 42, 0.04) !important;
+}
+
+.instance-panel-title,
+.theme-error-title {
+  font-family: var(--font-serif-bcg);
+  font-weight: 700;
 }
 
 .instance-panel-kicker {

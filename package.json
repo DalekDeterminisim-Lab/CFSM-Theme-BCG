@@ -1,7 +1,7 @@
 {
   "name": "cfsm-theme-bcg",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "CFSM-Theme-BCG - Executive consulting editorial theme for CF-Server-Monitor (derived from CFSM-SAO)",
   "author": "WAOR",
