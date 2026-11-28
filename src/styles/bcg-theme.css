@@ -1,0 +1,565 @@
+/* ==========================================================================
+   BCG (Boston Consulting Group) Executive Editorial Theme for CF-Server-Monitor
+   Built on top of CFSM-SAO (MIT) — crisp editorial typography, signature
+   BCG Emerald (#177B57), architectural hairline borders, restrained consulting
+   data palettes, and zero neon / heavy glassmorphism.
+   ========================================================================== */
+
+:root,
+:root[data-appearance="light"] {
+  --font-serif-bcg:
+    "Georgia", "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong",
+    "Noto Serif SC", "Source Han Serif SC", serif;
+
+  /* Surfaces — warm archival paper & subtle sage-slate grounding */
+  --bg-0: #f4f5f3;
+  --surface-bg: #f4f5f3;
+  --surface: #ffffff;
+  --surface-elev: #ebefec;
+  --surface-sunken: #f2f5f3;
+  --hover-bg: #eef3f0;
+
+  /* Architectural hairlines */
+  --border: rgba(11, 59, 42, 0.11);
+  --border-subtle: rgba(11, 59, 42, 0.06);
+  --border-strong: rgba(11, 59, 42, 0.24);
+  --hairline: rgba(11, 59, 42, 0.09);
+
+  /* High-contrast editorial ink */
+  --text-primary: #111c18;
+  --text-secondary: #3f524a;
+  --text-tertiary: #667a71;
+  --text-on-strong: #ffffff;
+
+  --fill-secondary: rgba(11, 59, 42, 0.08);
+  --fill-tertiary: rgba(11, 59, 42, 0.04);
+
+  /* BCG brand emerald */
+  --bcg-emerald: #177b57;
+  --bcg-forest: #0b4f37;
+  --bcg-mint-tint: rgba(23, 123, 87, 0.09);
+  --accent-500: #177b57;
+  --accent-strong: #0b4f37;
+  --theme-accent: #177b57;
+  --ring: rgba(23, 123, 87, 0.35);
+
+  /* Consulting chart metric palette (restrained, print-safe) */
+  --progress-bg: #dfe6e2;
+  --progress-cpu: #177b57;
+  --progress-memory: #0f5f66;
+  --progress-swap: #4a6b60;
+  --progress-disk: #b87c24;
+  --progress-network: #1f8f66;
+  --progress-load: #7d5c3b;
+
+  --status-success: #177b57;
+  --status-warning: #b87c24;
+  --status-error: #b8332a;
+  --status-info: #0f5f66;
+  --status-online: #177b57;
+  --status-offline: #73827b;
+
+  /* Latency tiers: BCG emerald → sage green → warm ochre → amber → brick red */
+  --latency-excellent: #177b57;
+  --latency-good: #4f9a6e;
+  --latency-moderate: #b2932a;
+  --latency-elevated: #c47624;
+  --latency-critical: #b8332a;
+
+  /* Bandwidth heat */
+  --speed-idle: #177b57;
+  --speed-low: #b28726;
+  --speed-high: #c46d24;
+  --speed-max: #b8332a;
+
+  /* Traffic direction */
+  --traffic-up: #0b4f37;
+  --traffic-down: #1f8f66;
+
+  /* Overview stat card metric color variables */
+  --metric-connections-color: #0f5f66;
+  --metric-cpu-color: #177b57;
+  --metric-ram-color: #216e75;
+  --metric-disk-color: #b87c24;
+  --metric-traffic-color: #0b4f37;
+  --metric-uptime-color: #1f8f66;
+  --metric-asset-color: #7d5c3b;
+  --metric-nodes-color: #177b57;
+  --metric-bandwidth-color: #0f5f66;
+  --metric-swap-color: #4a6b60;
+  --metric-load-color: #9e6b29;
+  --metric-process-color: #2e6b5e;
+  --metric-cores-color: #0b4f37;
+  --metric-ping-color: #177b57;
+  --metric-loss-color: #177b57;
+  --loss-color-good: #177b57;
+  --loss-color-warning: #b87c24;
+  --loss-color-error: #b8332a;
+
+  /* Override green tag badges for V4/V6 pills to BCG emerald */
+  --tag-green-bg: rgba(23, 123, 87, 0.1);
+  --tag-green-fg: #0b4f37;
+  --tag-gray-bg: rgba(11, 59, 42, 0.06);
+  --tag-gray-fg: #3b4d45;
+
+  --canvas-glow: none;
+}
+
+:root[data-appearance="dark"] {
+  --bg-0: #08100d;
+  --surface-bg: #08100d;
+  --surface: #12201a;
+  --surface-elev: #0d1814;
+  --surface-sunken: #09120e;
+  --hover-bg: #182a23;
+
+  --border: rgba(145, 208, 179, 0.13);
+  --border-subtle: rgba(145, 208, 179, 0.07);
+  --border-strong: rgba(145, 208, 179, 0.26);
+  --hairline: rgba(145, 208, 179, 0.1);
+
+  --text-primary: #eef4f1;
+  --text-secondary: #9bb1a7;
+  --text-tertiary: #6d847a;
+  --text-on-strong: #06100c;
+
+  --fill-secondary: rgba(145, 208, 179, 0.1);
+  --fill-tertiary: rgba(145, 208, 179, 0.05);
+
+  --bcg-emerald: #2cc58b;
+  --bcg-forest: #177b57;
+  --bcg-mint-tint: rgba(44, 197, 139, 0.13);
+  --accent-500: #2cc58b;
+  --accent-strong: #177b57;
+  --theme-accent: #2cc58b;
+  --ring: rgba(44, 197, 139, 0.45);
+
+  --progress-bg: #1d3129;
+  --progress-cpu: #2cc58b;
+  --progress-memory: #39a5ab;
+  --progress-swap: #6da18e;
+  --progress-disk: #d99b38;
+  --progress-network: #38d399;
+  --progress-load: #b68a5d;
+
+  --status-success: #2cc58b;
+  --status-warning: #d99b38;
+  --status-error: #e0554b;
+  --status-info: #39a5ab;
+  --status-online: #2cc58b;
+  --status-offline: #687c73;
+
+  --latency-excellent: #2cc58b;
+  --latency-good: #6ec489;
+  --latency-moderate: #cfb347;
+  --latency-elevated: #d98e36;
+  --latency-critical: #e0554b;
+
+  --speed-idle: #2cc58b;
+  --speed-low: #d9a438;
+  --speed-high: #de823c;
+  --speed-max: #e0554b;
+
+  --traffic-up: #39a5ab;
+  --traffic-down: #2cc58b;
+
+  --metric-connections-color: #39a5ab;
+  --metric-cpu-color: #2cc58b;
+  --metric-ram-color: #4eb7bc;
+  --metric-disk-color: #d99b38;
+  --metric-traffic-color: #2cc58b;
+  --metric-uptime-color: #38d399;
+  --metric-asset-color: #c79c6d;
+  --metric-nodes-color: #2cc58b;
+  --metric-bandwidth-color: #39a5ab;
+  --metric-swap-color: #6da18e;
+  --metric-load-color: #d99b38;
+  --metric-process-color: #5cb898;
+  --metric-cores-color: #2cc58b;
+  --metric-ping-color: #2cc58b;
+  --metric-loss-color: #2cc58b;
+  --loss-color-good: #2cc58b;
+  --loss-color-warning: #d99b38;
+  --loss-color-error: #e0554b;
+
+  --tag-green-bg: rgba(44, 197, 139, 0.14);
+  --tag-green-fg: #5de0ad;
+  --tag-gray-bg: rgba(145, 208, 179, 0.1);
+  --tag-gray-fg: #b4c8be;
+}
+
+/* ==========================================================================
+   1. Top Navigation Bar — BCG Signature Emerald Accent Rule
+   ========================================================================== */
+.mao-top-nav-bar {
+  background: var(--surface) !important;
+  border-top: 3px solid var(--bcg-emerald);
+  border-bottom: 1px solid var(--border) !important;
+  box-shadow: 0 1px 0 rgba(11, 59, 42, 0.04);
+}
+
+:root[data-appearance="dark"] .mao-top-nav-bar {
+  background: #0b1511 !important;
+  border-top: 3px solid var(--bcg-emerald);
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.mao-nav-title,
+.home-brand-title {
+  font-family: var(--font-serif-bcg);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+/* ==========================================================================
+   2. Editorial Typography & Removal of Rainbow / Aurora Sweep Effects
+   ========================================================================== */
+.mao-hero-greeting,
+.mao-section-title,
+.instance-panel-title,
+.theme-error-title {
+  font-family: var(--font-serif-bcg);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.aurora-text-layer-animated,
+.aurora-text-layer-only,
+.dia-sweep-layer {
+  background-image: linear-gradient(120deg, var(--bcg-forest) 0%, var(--bcg-emerald) 65%, #238c64 100%) !important;
+  background-size: 100% 100% !important;
+  animation: none !important;
+  opacity: 1 !important;
+}
+
+:root[data-appearance="dark"] .aurora-text-layer-animated,
+:root[data-appearance="dark"] .aurora-text-layer-only,
+:root[data-appearance="dark"] .dia-sweep-layer {
+  background-image: linear-gradient(120deg, #eef4f1 0%, #6ee7b7 60%, #2cc58b 100%) !important;
+}
+
+.mao-badge {
+  border-radius: 3px !important;
+  background: var(--bcg-mint-tint) !important;
+  border: 1px solid color-mix(in srgb, var(--bcg-emerald) 28%, transparent) !important;
+  color: var(--bcg-forest) !important;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+}
+
+:root[data-appearance="dark"] .mao-badge {
+  color: #7ee8bd !important;
+}
+
+/* ==========================================================================
+   3. Architectural Containers — Sharp Geometry, Paper Cards, Zero Blur
+   ========================================================================== */
+.mao-dashboard-hero,
+.mao-cluster-card {
+  border-radius: 8px !important;
+  border: 1px solid var(--border) !important;
+  border-top: 2px solid var(--bcg-emerald) !important;
+  background: var(--surface-elev) !important;
+  box-shadow: 0 2px 10px -4px rgba(11, 59, 42, 0.06) !important;
+}
+
+:root[data-appearance="dark"] .mao-dashboard-hero,
+:root[data-appearance="dark"] .mao-cluster-card {
+  background: var(--surface-elev) !important;
+  box-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.55) !important;
+}
+
+/* Overview Metric Cards */
+.mao-stat-card {
+  border-radius: 5px !important;
+  border: 1px solid var(--border) !important;
+  background: var(--surface) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: 0 1px 2px rgba(11, 59, 42, 0.04) !important;
+}
+
+.mao-stat-card:hover {
+  background: var(--surface) !important;
+  border-color: color-mix(in srgb, var(--bcg-emerald) 45%, var(--border)) !important;
+  box-shadow: 0 4px 12px -4px rgba(11, 59, 42, 0.1) !important;
+  transform: translateY(-1px);
+}
+
+:root[data-appearance="dark"] .mao-stat-card {
+  background: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+:root[data-appearance="dark"] .mao-stat-card:hover {
+  background: var(--hover-bg) !important;
+  border-color: color-mix(in srgb, var(--bcg-emerald) 55%, var(--border)) !important;
+}
+
+/* Neutralize non-BCG EVA / Divergence palette overrides on overview cards */
+[data-palette="eva"] .mao-stat-card,
+[data-palette="divergence"] .mao-stat-card,
+[data-palette="default"] .mao-stat-card {
+  --metric-connections-color: var(--status-info);
+  --metric-cpu-color: var(--progress-cpu);
+  --metric-ram-color: var(--progress-memory);
+  --metric-disk-color: var(--progress-disk);
+  --metric-traffic-color: var(--traffic-up);
+  --metric-uptime-color: var(--status-success);
+  --metric-asset-color: var(--progress-load);
+  --metric-nodes-color: var(--bcg-emerald);
+  --metric-bandwidth-color: var(--status-info);
+  --metric-swap-color: var(--progress-swap);
+  --metric-load-color: var(--progress-disk);
+  --metric-process-color: var(--progress-network);
+  --metric-cores-color: var(--bcg-emerald);
+  --metric-ping-color: var(--bcg-emerald);
+  --metric-loss-color: var(--bcg-emerald);
+  --loss-color-good: var(--status-success);
+  --loss-color-warning: var(--status-warning);
+  --loss-color-error: var(--status-error);
+}
+
+/* ==========================================================================
+   4. Server Cards (Classic & Layered) — Executive Report Exhibit Style
+   ========================================================================== */
+.server-card,
+.compact-node-card,
+.mini-node-card {
+  border-radius: 6px !important;
+  border: 1px solid var(--border) !important;
+  background: var(--surface) !important;
+  box-shadow: 0 1px 3px rgba(11, 59, 42, 0.05) !important;
+}
+
+.server-card:hover,
+.compact-node-card:hover,
+.mini-node-card:hover {
+  border-color: color-mix(in srgb, var(--bcg-emerald) 48%, var(--border)) !important;
+  box-shadow: 0 8px 20px -8px rgba(11, 59, 42, 0.14) !important;
+  transform: translateY(-1px);
+}
+
+/* Layered dual-tier card → Crisp exhibit body + tinted footnote latency deck */
+.server-card.is-layered,
+.compact-node-card.is-layered,
+.mini-node-card.is-layered {
+  border-radius: 6px !important;
+  border: 1px solid var(--border) !important;
+  border-top: 2px solid var(--bcg-emerald) !important;
+  background: var(--surface-sunken) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: 0 2px 6px -2px rgba(11, 59, 42, 0.06) !important;
+  padding: 5px 5px 6px 5px !important;
+}
+
+:root[data-appearance="dark"] .server-card.is-layered,
+:root[data-appearance="dark"] .compact-node-card.is-layered,
+:root[data-appearance="dark"] .mini-node-card.is-layered {
+  background: #0b1511 !important;
+  border-color: var(--border) !important;
+  border-top-color: var(--bcg-emerald) !important;
+  box-shadow: 0 4px 16px -4px rgba(0, 0, 0, 0.45) !important;
+}
+
+.server-card.is-layered:hover,
+.compact-node-card.is-layered:hover,
+.mini-node-card.is-layered:hover {
+  border-color: color-mix(in srgb, var(--bcg-emerald) 45%, var(--border)) !important;
+  border-top-color: var(--bcg-forest) !important;
+  background: var(--surface-sunken) !important;
+  box-shadow: 0 10px 24px -8px rgba(11, 59, 42, 0.14) !important;
+  transform: translateY(-1px);
+}
+
+:root[data-appearance="dark"] .server-card.is-layered:hover,
+:root[data-appearance="dark"] .compact-node-card.is-layered:hover,
+:root[data-appearance="dark"] .mini-node-card.is-layered:hover {
+  border-top-color: var(--bcg-emerald) !important;
+  background: #0d1914 !important;
+}
+
+.server-card.is-layered .server-card-layered-top,
+.compact-node-card.is-layered .server-card-layered-top,
+.mini-node-card.is-layered .server-card-layered-top {
+  border-radius: 4px !important;
+  border: 1px solid var(--border-subtle) !important;
+  background: var(--surface) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+.server-card.is-layered:hover .server-card-layered-top,
+.compact-node-card.is-layered:hover .server-card-layered-top,
+.mini-node-card.is-layered:hover .server-card-layered-top {
+  background: var(--surface) !important;
+  border-color: var(--border) !important;
+  box-shadow: none !important;
+}
+
+.server-card.is-offline,
+.compact-node-card.is-offline,
+.mini-node-card.is-offline {
+  border-top-color: var(--status-offline) !important;
+}
+
+.server-card-title-link {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.server-card-title-link:hover {
+  color: var(--bcg-emerald) !important;
+}
+
+.server-card-subtitle,
+.ip-stack-badge {
+  border-radius: 3px !important;
+  letter-spacing: 0.03em;
+}
+
+/* ==========================================================================
+   5. Group Tabs, Controls & Floating Bar — Sharp Executive Controls
+   ========================================================================== */
+.home-group-tabs {
+  border-radius: 5px !important;
+  border: 1px solid var(--border) !important;
+  background: var(--surface) !important;
+  padding: 3px !important;
+}
+
+.home-group-tabs button {
+  border-radius: 3px !important;
+  font-weight: 600;
+}
+
+.home-group-tabs button[data-active="true"] {
+  background: var(--bcg-emerald) !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+:root[data-appearance="dark"] .home-group-tabs button[data-active="true"] {
+  background: var(--bcg-emerald) !important;
+  color: #06120d !important;
+}
+
+.control-button {
+  border-radius: 5px !important;
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.control-button:hover {
+  border-color: var(--bcg-emerald) !important;
+  color: var(--bcg-emerald) !important;
+}
+
+/* ==========================================================================
+   6. Cluster Heatmap Matrix — BCG Emerald Gradient (Overrides EVA Neon)
+   ========================================================================== */
+.mao-matrix-section .mao-heatmap-cell {
+  border-radius: 2px !important;
+}
+
+.mao-matrix-section .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section .mao-legend-box.is-low-load,
+.mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section[data-palette="eva"] .mao-legend-box.is-low-load {
+  background: rgba(23, 123, 87, 0.24) !important;
+  box-shadow: none !important;
+}
+
+:root[data-appearance="dark"] .mao-matrix-section .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+:root[data-appearance="dark"] .mao-matrix-section .mao-legend-box.is-low-load,
+:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-low-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-legend-box.is-low-load {
+  background: #124533 !important;
+  box-shadow: none !important;
+}
+
+.mao-matrix-section .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section .mao-legend-box.is-medium-load,
+.mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section[data-palette="eva"] .mao-legend-box.is-medium-load {
+  background: #177b57 !important;
+  box-shadow: none !important;
+}
+
+:root[data-appearance="dark"] .mao-matrix-section .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+:root[data-appearance="dark"] .mao-matrix-section .mao-legend-box.is-medium-load,
+:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-medium-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+:root[data-appearance="dark"] .mao-matrix-section[data-palette="eva"] .mao-legend-box.is-medium-load {
+  background: #2cc58b !important;
+  box-shadow: none !important;
+}
+
+.mao-matrix-section .mao-heatmap-cell.is-high-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section .mao-legend-box.is-high-load,
+.mao-matrix-section[data-palette="eva"] .mao-heatmap-cell.is-high-load:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section[data-palette="eva"] .mao-legend-box.is-high-load {
+  background: #b87c24 !important;
+  box-shadow: none !important;
+}
+
+.mao-matrix-section .mao-heatmap-cell.is-offline:not(.is-sao-pixel):not(.is-sao-beam):not(.is-sao-bg):not(.is-sao-unlit),
+.mao-matrix-section .mao-legend-box.is-offline {
+  background: #b8332a !important;
+  box-shadow: none !important;
+}
+
+/* ==========================================================================
+   7. Instance Detail Panels, Modals, and Site Footer
+   ========================================================================== */
+.instance-panel {
+  border-radius: 6px !important;
+  border: 1px solid var(--border) !important;
+  background: var(--surface) !important;
+  box-shadow: 0 1px 3px rgba(11, 59, 42, 0.04) !important;
+}
+
+.instance-panel-kicker {
+  color: var(--bcg-emerald) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.access-error-card {
+  border-radius: 8px !important;
+  border-top: 3px solid var(--bcg-emerald) !important;
+  background: var(--surface) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.access-error-refresh-btn {
+  border-radius: 4px !important;
+  background: var(--bcg-emerald) !important;
+  border-color: var(--bcg-emerald) !important;
+  color: #ffffff !important;
+}
+
+.home-footer-capsule {
+  border-radius: 5px !important;
+  border: 1px solid var(--border) !important;
+  background: var(--surface) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: 0 1px 3px rgba(11, 59, 42, 0.05) !important;
+}
+
+.home-footer-title {
+  color: var(--bcg-emerald) !important;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.surface-inset {
+  border-radius: 4px !important;
+}
